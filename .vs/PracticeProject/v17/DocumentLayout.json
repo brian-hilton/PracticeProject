@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\repos\\PracticeProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AD3F64-2FD2-49A0-AC11-B2787AEB5CE6}|PracticeProject\\PracticeProject.csproj|c:\\repos\\practiceproject\\practiceproject\\employeemodels\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AD3F64-2FD2-49A0-AC11-B2787AEB5CE6}|PracticeProject\\PracticeProject.csproj|solutionrelative:practiceproject\\employeemodels\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AD3F64-2FD2-49A0-AC11-B2787AEB5CE6}|PracticeProject\\PracticeProject.csproj|c:\\repos\\practiceproject\\practiceproject\\employeemodels\\contractemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AD3F64-2FD2-49A0-AC11-B2787AEB5CE6}|PracticeProject\\PracticeProject.csproj|solutionrelative:practiceproject\\employeemodels\\contractemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AD3F64-2FD2-49A0-AC11-B2787AEB5CE6}|PracticeProject\\PracticeProject.csproj|c:\\repos\\practiceproject\\practiceproject\\employeemodels\\fulltimeemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AD3F64-2FD2-49A0-AC11-B2787AEB5CE6}|PracticeProject\\PracticeProject.csproj|solutionrelative:practiceproject\\employeemodels\\fulltimeemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AD3F64-2FD2-49A0-AC11-B2787AEB5CE6}|PracticeProject\\PracticeProject.csproj|c:\\repos\\practiceproject\\practiceproject\\models\\practiceproblems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AD3F64-2FD2-49A0-AC11-B2787AEB5CE6}|PracticeProject\\PracticeProject.csproj|solutionrelative:practiceproject\\models\\practiceproblems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AD3F64-2FD2-49A0-AC11-B2787AEB5CE6}|PracticeProject\\PracticeProject.csproj|c:\\repos\\practiceproject\\practiceproject\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AD3F64-2FD2-49A0-AC11-B2787AEB5CE6}|PracticeProject\\PracticeProject.csproj|solutionrelative:practiceproject\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AD3F64-2FD2-49A0-AC11-B2787AEB5CE6}|PracticeProject\\PracticeProject.csproj|c:\\repos\\practiceproject\\practiceproject\\models\\testpracticeproblems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AD3F64-2FD2-49A0-AC11-B2787AEB5CE6}|PracticeProject\\PracticeProject.csproj|solutionrelative:practiceproject\\models\\testpracticeproblems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AD3F64-2FD2-49A0-AC11-B2787AEB5CE6}|PracticeProject\\PracticeProject.csproj|c:\\repos\\practiceproject\\practiceproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AD3F64-2FD2-49A0-AC11-B2787AEB5CE6}|PracticeProject\\PracticeProject.csproj|solutionrelative:practiceproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\repos\\PracticeProject\\PracticeProject\\EmployeeModels\\Employee.cs",
+              "RelativeDocumentMoniker": "PracticeProject\\EmployeeModels\\Employee.cs",
+              "ToolTip": "C:\\repos\\PracticeProject\\PracticeProject\\EmployeeModels\\Employee.cs",
+              "RelativeToolTip": "PracticeProject\\EmployeeModels\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T05:11:00.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ContractEmployee.cs",
+              "DocumentMoniker": "C:\\repos\\PracticeProject\\PracticeProject\\EmployeeModels\\ContractEmployee.cs",
+              "RelativeDocumentMoniker": "PracticeProject\\EmployeeModels\\ContractEmployee.cs",
+              "ToolTip": "C:\\repos\\PracticeProject\\PracticeProject\\EmployeeModels\\ContractEmployee.cs",
+              "RelativeToolTip": "PracticeProject\\EmployeeModels\\ContractEmployee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T05:07:52.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FullTimeEmployee.cs",
+              "DocumentMoniker": "C:\\repos\\PracticeProject\\PracticeProject\\EmployeeModels\\FullTimeEmployee.cs",
+              "RelativeDocumentMoniker": "PracticeProject\\EmployeeModels\\FullTimeEmployee.cs",
+              "ToolTip": "C:\\repos\\PracticeProject\\PracticeProject\\EmployeeModels\\FullTimeEmployee.cs",
+              "RelativeToolTip": "PracticeProject\\EmployeeModels\\FullTimeEmployee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T05:07:40.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TestPracticeProblems.cs",
+              "DocumentMoniker": "C:\\repos\\PracticeProject\\PracticeProject\\Models\\TestPracticeProblems.cs",
+              "RelativeDocumentMoniker": "PracticeProject\\Models\\TestPracticeProblems.cs",
+              "ToolTip": "C:\\repos\\PracticeProject\\PracticeProject\\Models\\TestPracticeProblems.cs",
+              "RelativeToolTip": "PracticeProject\\Models\\TestPracticeProblems.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T04:47:38.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\repos\\PracticeProject\\PracticeProject\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "PracticeProject\\Models\\Order.cs",
+              "ToolTip": "C:\\repos\\PracticeProject\\PracticeProject\\Models\\Order.cs",
+              "RelativeToolTip": "PracticeProject\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T04:20:41.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PracticeProblems.cs",
+              "DocumentMoniker": "C:\\repos\\PracticeProject\\PracticeProject\\Models\\PracticeProblems.cs",
+              "RelativeDocumentMoniker": "PracticeProject\\Models\\PracticeProblems.cs",
+              "ToolTip": "C:\\repos\\PracticeProject\\PracticeProject\\Models\\PracticeProblems.cs",
+              "RelativeToolTip": "PracticeProject\\Models\\PracticeProblems.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T02:49:39.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\repos\\PracticeProject\\PracticeProject\\Program.cs",
+              "RelativeDocumentMoniker": "PracticeProject\\Program.cs",
+              "ToolTip": "C:\\repos\\PracticeProject\\PracticeProject\\Program.cs",
+              "RelativeToolTip": "PracticeProject\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T02:46:31.652Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
